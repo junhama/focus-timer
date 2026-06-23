@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>focus-timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#ff6b6b">
+</head>
+<body>
+    <header>
+        <h1>focus-timer</h1>
+        <p>タスク管理付きポモドーロタイマー</p>
+    </header>
+    <main>
+        <section id="task-manager">
+            <h2>タスク管理</h2>
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="タスクを入力" required aria-label="タスク入力">
+                <button type="submit">追加</button>
+            </form>
+            <ul id="task-list" aria-label="タスクリスト"></ul>
+        </section>
+        <section id="timer">
+            <h2>タイマー</h2>
+            <div id="timer-display" aria-live="polite">25:00</div>
+            <button id="start-btn" aria-label="タイマー開始">開始</button>
+            <button id="stop-btn" aria-label="タイマー停止">停止</button>
+            <button id="reset-btn" aria-label="タイマーリセット">リセット</button>
+        </section>
+        <section id="stats">
+            <h2>統計</h2>
+            <p>完了ポモドーロ: <span id="completed-pomodoros" aria-label="完了ポモドーロ数">0</span></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 focus-timer</p>
+        <a href="https://ko-fi.com/focus-timer" target="_blank" rel="noopener" class="ko-fi-button">Ko-fiで応援</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

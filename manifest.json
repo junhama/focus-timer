@@ -1,0 +1,16 @@
+{
+  "name": "focus-timer",
+  "short_name": "FocusTimer",
+  "description": "タスク管理付きポモドーロタイマー",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ff6b6b",
+  "theme_color": "#ff6b6b",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}

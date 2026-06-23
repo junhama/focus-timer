@@ -1,0 +1,283 @@
+:root {
+    --primary: #ff6b6b;
+    --primary-dark: #ff5252;
+    --secondary: #4caf50;
+    --secondary-dark: #43a047;
+    --danger: #f44336;
+    --danger-dark: #d32f2f;
+    --info: #2196f3;
+    --info-dark: #1976d2;
+    --background: #f4f4f4;
+    --surface: #fff;
+    --text-primary: #333;
+    --text-secondary: #666;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background-color: var(--background);
+}
+
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.3rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+main {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section {
+    background: var(--surface);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    margin-top: 0;
+    color: var(--primary);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Task Manager */
+#task-form {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+#task-input {
+    flex: 1 1 200px;
+    min-width: 150px;
+    padding: 0.75rem 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#task-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255,107,107,0.25);
+}
+
+#task-form button {
+    padding: 0.75rem 1.5rem;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#task-form button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+#task-form button:active {
+    transform: translateY(0);
+}
+
+#task-form button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+#task-list {
+    list-style: none;
+}
+
+#task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+#task-list li:last-child {
+    border-bottom: none;
+}
+
+.task-delete {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.task-delete:hover {
+    background: var(--primary-dark);
+}
+
+/* Timer */
+#timer-display {
+    font-size: 5rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 2rem 0;
+    letter-spacing: 0.05rem;
+    font-family: 'Roboto Mono', monospace;
+    min-height: 4.5rem;
+}
+
+#timer button {
+    padding: 0.875rem 2rem;
+    margin: 0.5rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    display: inline-block;
+}
+
+#start-btn {
+    background: var(--secondary);
+    color: #fff;
+}
+
+#start-btn:hover {
+    background: var(--secondary-dark);
+    transform: translateY(-2px);
+}
+
+#start-btn:active {
+    transform: translateY(0);
+}
+
+#stop-btn {
+    background: var(--danger);
+    color: #fff;
+}
+
+#stop-btn:hover {
+    background: var(--danger-dark);
+    transform: translateY(-2px);
+}
+
+#reset-btn {
+    background: var(--info);
+    color: #fff;
+}
+
+#reset-btn:hover {
+    background: var(--info-dark);
+    transform: translateY(-2px);
+}
+
+#timer button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Stats */
+#stats {
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+#stats p {
+    font-size: 1.2rem;
+}
+
+/* Ko-fi Button */
+.ko-fi-button {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: #29abe0; /* Ko-fi color */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.ko-fi-button:hover {
+    background: #1e8bc3;
+    transform: translateY(-2px);
+}
+
+.ko-fi-button:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    header p {
+        font-size: 1.1rem;
+    }
+    main {
+        padding: 1.5rem;
+    }
+    section {
+        padding: 1.5rem;
+    }
+    #timer-display {
+        font-size: 4rem;
+    }
+    #task-form {
+        flex-direction: column;
+    }
+    #task-input {
+        width: 100%;
+    }
+    #task-form button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    header p {
+        font-size: 1rem;
+    }
+    #timer-display {
+        font-size: 3.5rem;
+    }
+}
